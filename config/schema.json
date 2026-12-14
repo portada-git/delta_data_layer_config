@@ -374,7 +374,7 @@
             "and": [
               "publication_name = 'DB'",
               "travel_departure_port rlike '(?i)^(?:\\\\s*(?!id.{0,2}).+\\\\s*)?$'",
-              "parsed_text rlike '(?i)^.{0,5}de id.*'"
+              "parsed_text rlike '(?iuU)^.{0,5}de id.*' or parsed_text rlike '(?iuU)^.{0,5}de ad[. ,;]+.*$' and travel_departure_port rlike '(?iuU)^ad[.;, ]*$'"
             ]
           }
         },
@@ -386,7 +386,7 @@
           "condition": {
             "and": [
               "publication_name = 'DB'",
-              "travel_departure_port rlike '(?i)^\\\\W*adem[aáà]s(?:\\\\W*).*$'"
+              {"or":["travel_departure_port rlike '(?i)^\\\\W*adem[aáà]s(?:\\\\W*).*$'", "length(travel_departure_port)>0"]}
             ]
           }
         },
@@ -427,6 +427,21 @@
           "type": "replace",
           "from": "LIT('')",
           "condition":"travel_departure_port rlike '(?i)^\\\\W*(?:(?:bote)|(?:bergant[ií]n)|(?:buque)|(?:balandra)|(?:corbeta)|(?:crucero)|(?:fragata)|(?:goleta)|(?:lugre)|(?:guairo)|(?:m[íi]stico)|(?:jabeque)|(?:pailebot)|(?:la[úu]d)|(?:paquete)|(?:polacra)|(?:queche)|(?:tartana)|(?:transporte)|(?:vapor))(?:(?:\\\\W+)|$).*$'"
+        },
+        {
+          "id": "fix_missing_DU_parsed_text",
+          "description": "Rellena el puerto para los parsed_text que comienzan por 'Du' en lugar de 'De'",
+          "type": "replace",
+          "from": {
+            "type": "expr",
+            "value": "regexp_extract(parsed_text, '(?uU)^[dD][Uu]\\\\W([A-Z]\\\\w{2,}(?: ?[ ,;yv] ?[A-Z]\\\\w{2,})*).{5,20}?\\\\W([A-Z]\\\\w+(?:\\\\W[A-Z]\\\\w+)*)\\\\W.*?$', 1)"
+          },
+          "condition": {
+            "and": [
+              "publication_name = 'DB'",
+              "parsed_text rlike '(?uU)^[dD][Uu]\\\\W([A-Z]\\\\w{2,}(?: ?[ ,;yv] ?[A-Z]\\\\w{2,})*).{5,20}?\\\\W([A-Z]\\\\w+(?:\\\\W[A-Z]\\\\w+)*)\\\\W.*?$'"
+            ]
+          }
         },
         {
           "id": "fix_missing_or_incomplete_value_1",
@@ -731,10 +746,11 @@
           "description": "elimina el contenido con valores erroneos",
           "type": "replace",
           "from": "LIT('')",
+          "lazy": true,
           "condition": {
               "and":[
                 "publication_name = 'DB'",
-                "ship_type rlike '(?iuU)^\\\\W*(?:antes|d[iíìï]as?)\\\\W*$'"
+                "ship_type rlike '(?iuU)^\\\\W*(?:antes|d[iíìï]as?|a .* costa de .*|a .* (?:se[nñ]ores|sres)|a\\\\W*(?:la|don))\\\\W*$'"
               ]
           }
         },
@@ -770,11 +786,11 @@
           "id": "delete_bad_init_1",
           "description": "elimina el contenido inicial incorrecto (letras sueltas)",
           "type": "replace",
-          "from": {"type": "expr", "value": "regexp_extract(ship_type, '(?iuU)^\\\\W*(?:\\\\w +(?:\\\\w +)*)(?:(?:(?=bote|bergant[ií]n|buque|balandra|corbeta|crucero|fragata|goleta|lugre|guairo|m[íi]stico|jabeque|pailebot|la[úu]d|paquete|polacra|queche|tartana|transporte|vapor))|[dyýỳÿeéèë]\\\\W+|(?:[íìi]d(?:em|[.,]{0,3})?\\\\W(?=bote|bergant[ií]n|buque|balandra|corbeta|crucero|fragata|goleta|lugre|guairo|m[íi]stico|jabeque|pailebot|la[úu]d|paquete|polacra|queche|tartana|transporte|vapor))|(?:id\\\\W+(?:en\\\\W+(?:(?:id)|(?:\\\\d{1,5}\\\\W+(?:[dhm][.,]{0,3}|d[iíì]as?|horas?|mes(?:es)?)))\\\\W+))?)(\\\\w{4,}.*)$', 1)"},
+          "from": {"type": "expr", "value": "regexp_extract(ship_type, '(?iuU)^\\\\W*(?:\\\\w[ .,;]+(?:\\\\w +)*)(?:(?:(?=bote|bergant[ií]n|buque|balandra|corbeta|crucero|fragata|goleta|lugre|guairo|m[íi]stico|jabeque|pailebot|la[úu]d|paquete|polacra|queche|tartana|transporte|vapor))|[dyýỳÿeéèë]\\\\W+|(?:[íìi]d(?:em|[.,]{0,3})?\\\\W(?=bote|bergant[ií]n|buque|balandra|corbeta|crucero|fragata|goleta|lugre|guairo|m[íi]stico|jabeque|pailebot|la[úu]d|paquete|polacra|queche|tartana|transporte|vapor))|(?:id\\\\W+(?:en\\\\W+(?:(?:id)|(?:\\\\d{1,5}\\\\W+(?:[dhm][.,]{0,3}|d[iíì]as?|horas?|mes(?:es)?)))\\\\W+))?)(\\\\w{4,}.*)$', 1)"},
           "condition": {
               "and":[
                 "publication_name = 'DB'",
-                "ship_type rlike '(?iuU)^\\\\W*(?:\\\\w +(?:\\\\w +)*)(?:(?:(?=bote|bergant[ií]n|buque|balandra|corbeta|crucero|fragata|goleta|lugre|guairo|m[íi]stico|jabeque|pailebot|la[úu]d|paquete|polacra|queche|tartana|transporte|vapor))|[dyýỳÿeéèë]\\\\W+|(?:[íìi]d(?:em|[.,]{0,3})?\\\\W(?=bote|bergant[ií]n|buque|balandra|corbeta|crucero|fragata|goleta|lugre|guairo|m[íi]stico|jabeque|pailebot|la[úu]d|paquete|polacra|queche|tartana|transporte|vapor))|(?:id\\\\W+(?:en\\\\W+(?:(?:id)|(?:\\\\d{1,5}\\\\W+(?:[dhm][.,]{0,3}|d[iíì]as?|horas?|mes(?:es)?)))\\\\W+))?)(\\\\w{4,}.*)$'"
+                "ship_type rlike '(?iuU)^\\\\W*(?:\\\\w[ .,;]+(?:\\\\w +)*)(?:(?:(?=bote|bergant[ií]n|buque|balandra|corbeta|crucero|fragata|goleta|lugre|guairo|m[íi]stico|jabeque|pailebot|la[úu]d|paquete|polacra|queche|tartana|transporte|vapor))|[dyýỳÿeéèë]\\\\W+|(?:[íìi]d(?:em|[.,]{0,3})?\\\\W(?=bote|bergant[ií]n|buque|balandra|corbeta|crucero|fragata|goleta|lugre|guairo|m[íi]stico|jabeque|pailebot|la[úu]d|paquete|polacra|queche|tartana|transporte|vapor))|(?:id\\\\W+(?:en\\\\W+(?:(?:id)|(?:\\\\d{1,5}\\\\W+(?:[dhm][.,]{0,3}|d[iíì]as?|horas?|mes(?:es)?)))\\\\W+))?)(\\\\w{4,}.*)$'"
               ]
           }
         },
@@ -836,7 +852,7 @@
           "condition": {
             "and": [
               "publication_name = 'DB'",
-              "parsed_text rlike '(?iuU)^\\\\W*(?!(?:d.|nota)\\\\W)(?!.*(?:en|de) \\\\d+\\\\W[dtmh])(?!.*(?:bote|bergant[ií]n|buque|balandra|corbeta|crucero|fragata|goleta|lugre|guairo|m[íi]stico|jabeque|pailebot|la[úu]d|paquete|polacra|queche|tartana|transporte|vapor)).*(?=(?:señores|don|sres)\\\\W).*$'"
+              "parsed_text rlike '(?iuU)^\\\\W*(?!(?:d.|nota)\\\\W)(?!.*(?:en|de) \\\\d+\\\\W[dtmh])(?!.*(?:bote|bergant[ií]n|buque|balandra|corbeta|crucero|fragata|goleta|lugre|guairo|m[íi]stico|jabeque|pailebot|la[úu]d|paquete|polacra|queche|tartana|transporte|vapor)).*(?=(?:se[ñn]ores|don|sres)\\\\W).*$'"
             ]
           }
         }
@@ -1157,6 +1173,7 @@
   "delete_if": [
     "parsed_text rlike '(?iuU)^(?:(?:(?:\\\\W|[^d])[^ed][^el]?)|(?:di[ap]:? )|(?:id.?))?.{0,2}para\\\\W.*$'",
     "parsed_text rlike '(?i).*(?:(?:acorazado)|(?:torpedero)).*'",
-    "(publication_name = 'DB' and parsed_text rlike '(?iuU)^\\\\W*adem[aáàä]s\\\\W\\\\d+.*$')"
+    "(publication_name = 'DB' and parsed_text rlike '(?iuU)^\\\\W*adem[aáàä]s\\\\W\\\\d+.*$')",
+    "(publication_name = 'DB' and parsed_text rlike '(?iuU)^(?!^de (?!la costa).{2,}).{0,25}\\\\W+costa\\\\W+.{2,10}principado\\\\W.*$')"
   ]
 }

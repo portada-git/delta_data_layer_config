@@ -1,0 +1,1643 @@
+{
+  "operation_id":"set_lost_parsed_text",
+  "operation_desc": "Reassignment of parsed_text values due to their loss during extraction.",
+  "field_id":"temp_key",
+  "field_to_be_assigned":"parsed_text",
+  "from":[
+    {
+      "temp_key": "HAB_065362",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Matanzas gol. Ignacità, pat. Memani, 430 id. id.. 10 piés table. 52 Ferones tasajo, 50 gar, y 12 bar. liquido. 36 seretas con baldoans, cajas frutas."
+    },
+    {
+      "temp_key": "HAB_067501",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sagua la Grande vap. Carolina, op. Bargaro,,1797 terolos tabaco, 78 pipas aguardiento, 4° caja y un banl con calzado Bahia Hondag Dolorita, p Escandal 1, 74 plpas aguardiente-La"
+    },
+    {
+      "temp_key": "HAB_067502",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "La Teja g. Habanera, D. Mon tero, 000 sacos carbon"
+    },
+    {
+      "temp_key": "HAB_067503",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Jaruco g. Jaruqueña, p. Vidal, 00acos maiz del pais"
+    },
+    {
+      "temp_key": "HAB_067504",
+      "note": "Esta entrada no tiene el parsed text, hay que rehacer el cargo list",
+      "parsed_text": "Sagua la Granto g. Sagilera, p. Forrer, 50 tosas choba, 2000 docenas sogas majagua, 20 tercios tabaco on rama"
+    },
+    {
+      "temp_key": "HAB_067505",
+      "note": "Esta entrada no tiene el parsed text, hay que rehacer el cargo list",
+      "parsed_text": "8agua la Grando g. Ermin a p. Prat, 233 oaballos leña, 'varas tirantes. 7 saço³ carbón 4 pipas cobro viejo."
+    },
+    {
+      "temp_key": "HAB_067609",
+      "note": "Esta entrada no tiene el parsed text, hay que rehacer el cargo list",
+      "parsed_text": "Dia 22-De Jarnco g. Jarnquefin, p. Vidal, 100 sacoB maiz"
+    },
+    {
+      "temp_key": "HAB_067610",
+      "note": "Esta entrada no tiene el parsed text, hay que rehacer el cargo list",
+      "parsed_text": "Cárdenas g. Antonica, p. Martin, 70 c. azúcar, 10 pipas vico, bocoyes con abono, lio asrones."
+    },
+    {
+      "temp_key": "HAB_070952",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cuba vapor Pájaro del Oceano, cap. Llovet, con 17 mil tabacos, 33 tercíos idem, 136 sacos maíz, 178 cueros al pelo. 270 garrafonos anisado, 20 qts. cera, 2 barriles sebo, 8 idem aceite do coco, 2 barriles café, 3 barriles cacao, varias cajas mercaucías, 1 pieza hiorro para máquina, 1 caja efectos, telegráficos, 1 c. picadura, 4 cajas con 40 qte. desperdiolos de algondon, 1 caja camisas, 5 cajas género un piano, 8 cajas fibros de uso, 4 cajas cobre viejo, 92 tercios cera, 1 caja ropa"
+    },
+    {
+      "temp_key": "HAB_070953",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Cuba vapor Triunfo, cap. Cacho, con 80 cueros al pelo."
+    },
+    {
+      "temp_key": "HAB_070954",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Cárdenas vap. Cárdenas cap. Jofro, con 1482 cajas a– zúcar"
+    },
+    {
+      "temp_key": "HAB_070955",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Cárdenas vapor Comercio, cap. Altau, 20 pipas vacias, 8 tercios suelas, 4 idom carnaza, 8 garrafones aguardiente. 2 c. azúcar y 3 idem cigarros."
+    },
+    {
+      "temp_key": "HAB_070956",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sagua y Caibarien vapor Nuovo Almendares, cap. Mas, con 35 cajas azúcar, 60 pipas agnardiente, 56 cueros al pelo, 2 garrafones melado, 1 tercerola miel y 1 caja rotratos."
+    },
+    {
+      "temp_key": "HAB_070957",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Jaruco gol. Cuatro Hermanas, Enseñat, 62 bocoyes miel concentrado. De Cárdenas gol. Clio, pat. Pujol, con 600 c. azúcar y 43 c. fideos."
+    },
+    {
+      "temp_key": "HAB_070958",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas gol. Clio, pat. Pujol, con 600 c. azúcar y 43 c. fideos."
+    },
+    {
+      "temp_key": "HAB_070959",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Canasi gol. Correo de Canasi, pat. Suaso, 250 cajas azúcar y pipas aguardiente."
+    },
+    {
+      "temp_key": "HAB_070960",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas gol. Jóven Carlota, pat. Basilio, con 500 o. azúcar y un ajuar de casa usado."
+    },
+    {
+      "temp_key": "HAB_070961",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Cárdenas gol. Rosita, pat. Dardell, con 520 cajas a. zúcar."
+    },
+    {
+      "temp_key": "HAB_070962",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas gol. Tres Toresa, pat.Domingo, con 600 e. azúcar."
+    },
+    {
+      "temp_key": "HAB_070963",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas gol; Vietoria, pat. Badaró, con 540 cajas a zúcar."
+    },
+    {
+      "temp_key": "HAB_070964",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sagua gol. Providencia, pat. Colomar, con 400 sacos carbon y 300 caballos leña."
+    },
+    {
+      "temp_key": "HAB_070965",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sierra Morena gol, Marfa, pt. Paula, con 390 cajas a zúcar, 34 bocoyes idem y 2 bultos serones."
+    },
+    {
+      "temp_key": "HAB_070966",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas gol. Juauita. pat. Boshc, con 620 cajas n zúcar."
+    },
+    {
+      "temp_key": "HAB_070967",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Santa Cruz gol. Primera Constancia pat. Puig, con 150 cajas azúcar, 47 bocoyes mascabado y 50 sacos niniz."
+    },
+    {
+      "temp_key": "HAB_070968",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De la Dominica gol. Isabelita pat. Lopez, con 195 cajas azúcar."
+    },
+    {
+      "temp_key": "HAB_070969",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Canasi gol. Josefa, pat. Alejo, con 38 bocoyos mascabado y 19 Idem miel de purga"
+    },
+    {
+      "temp_key": "HAB_070970",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Matanzas got. Maria, pat. Cudilleiro, con 3,250 qts. tasajo."
+    },
+    {
+      "temp_key": "HAB_070971",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Rio la Palma gol. Catalina, pat. Mary, con 70 tercios tabaco, 250 sacos carbon, 200 atravesaños, 200 caballos lefia, 25 arrobas cera. 25 garrafones miel de abejas y 200 08tacas de carretas"
+    },
+    {
+      "temp_key": "HAB_070972",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Mantua gol. Marianita, pat. Torres, con 800 sacos carbon, 80 arrobas cera, 300 garrafones miel do abejas, 125 arrobas lana iniraguano, 8 tercios tabaco, 20 cnoros al pelo y 8 arrobas caroy en conchas."
+    },
+    {
+      "temp_key": "HAB_070973",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Caibarien goleta Engracia, patron Arbona, con 1500 horcones madera, 15 quintales quesos 26 tercerolas sobo, 80 tercios tabaco, 14 sacos frijoles, 150 cueros al polo, 30 arrobas cera, 11 tercerolas azúcar, 400 docenas esponjas,2 sacos pidadura."
+    },
+    {
+      "temp_key": "HAB_070974",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De la Teja gol. Maria, pat. Montell, con 600 sacos carbou."
+    },
+    {
+      "temp_key": "HAB_070975",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas gol. Gertrudis, pat. Roselló, con 420 cajas azúcar."
+    },
+    {
+      "temp_key": "HAB_070976",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas gol. Genoveva, pat. Barrera, con 500 cajas azúcar."
+    },
+    {
+      "temp_key": "HAB_070977",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas gol. Genoveva, pat. Barrera, con 500 cajas azúcar. De Cárdenas gol. Tres Marias pat. Perelló, 500 cajas azŃсаг."
+    },
+    {
+      "temp_key": "HAB_070978",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Cárdenas gol. Amistad, pat. Virella, con 830 cajas azúcar."
+    },
+    {
+      "temp_key": "HAB_070979",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sierra Morena gol. América, pat. Canera, cou 382 cajas azúcar, 1 caja palomas. De Sierra Morena gol. Seis Manuelas, pat. Cabrera, con 670 cajas azúcar, 20 bocoyes idem. De la Ortigosa gol. Bonifacia, pat. Pereira; con 260 cajas azúcar, 8 pipas aguardiente. De Cárdenas gol. Aguila de Oro, pat Mary, con 500 cajas azúcar, 20 bocoyes id. De Cardenas gol. Nueva Rosa, pat. Juan, con 60 cajas azúcar, 2300 cortes do caja. De Cabañas gl. Caballo Marino pat. Lopez, 393 cajas azúcary 16 pipas aguardiente."
+    },
+    {
+      "temp_key": "HAB_070980",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sierra Morena gol. Seis Manuelas, pat. Cabrera, con 670 cajas azúcar, 20 bocoyes idem. De la Ortigosa gol. Bonifacia, pat. Pereira; con 260 cajas azúcar, 8 pipas aguardiente. De Cárdenas gol. Aguila de Oro, pat Mary, con 500 cajas azúcar, 20 bocoyes id. De Cardenas gol. Nueva Rosa, pat. Juan, con 60 cajas azúcar, 2300 cortes do caja. De Cabañas gl. Caballo Marino pat. Lopez, 393 cajas azúcary 16 pipas aguardiente."
+    },
+    {
+      "temp_key": "HAB_070981",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De la Ortigosa gol. Bonifacia, pat. Pereira; con 260 cajas azúcar, 8 pipas aguardiente. De Cárdenas gol. Aguila de Oro, pat Mary, con 500 cajas azúcar, 20 bocoyes id. De Cardenas gol. Nueva Rosa, pat. Juan, con 60 cajas azúcar, 2300 cortes do caja. De Cabañas gl. Caballo Marino pat. Lopez, 393 cajas azúcary 16 pipas aguardiente."
+    },
+    {
+      "temp_key": "HAB_070982",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas gol. Aguila de Oro, pat Mary, con 500 cajas azúcar, 20 bocoyes id. De Cardenas gol. Nueva Rosa, pat. Juan, con 60 cajas azúcar, 2300 cortes do caja. De Cabañas gl. Caballo Marino pat. Lopez, 393 cajas azúcary 16 pipas aguardiente."
+    },
+    {
+      "temp_key": "HAB_070983",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cardenas gol. Nueva Rosa, pat. Juan, con 60 cajas azúcar, 2300 cortes do caja. De Cabañas gl. Caballo Marino pat. Lopez, 393 cajas azúcary 16 pipas aguardiente."
+    },
+    {
+      "temp_key": "HAB_070984",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cabañas gl. Caballo Marino pat. Lopez, 393 cajas azúcary 16 pipas aguardiente."
+    },
+    {
+      "temp_key": "HAB_070985",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cabañas gl. Caballo Marino pat. Lopez, 393 cajas azúcary 16 pipas aguardiente. De la Teja gol. Castilla, pat. Roja, con 500 cajas azúcar."
+    },
+    {
+      "temp_key": "HAB_070986",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cabañas gl. Caballo Marino pat. Lopez, 393 cajas azúcary 16 pipas aguardiente. De la Teja gol. Castilla, pat. Roja, con 500 cajas azúcar. De Cárdenas gol, Trinidad, pat. Martorell, con 230 cajas y 20 bocoyes azúcar."
+    },
+    {
+      "temp_key": "HAB_070987",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cabañas gl. Caballo Marino pat. Lopez, 393 cajas azúcary 16 pipas aguardiente. De la Teja gol. Castilla, pat. Roja, con 500 cajas azúcar. De Cárdenas gol, Trinidad, pat. Martorell, con 230 cajas y 20 bocoyes azúcar. De la Teja gol. Dos Soflas, pat. Coyula, con 351 cajas, 10 estuches azúcur, 38 cuarterofas miel do purga."
+    },
+    {
+      "temp_key": "HAB_070988",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cabañas gl. Caballo Marino pat. Lopez, 393 cajas azúcary 16 pipas aguardiente. De la Teja gol. Castilla, pat. Roja, con 500 cajas azúcar. De Cárdenas gol, Trinidad, pat. Martorell, con 230 cajas y 20 bocoyes azúcar. De la Teja gol. Dos Soflas, pat. Coyula, con 351 cajas, 10 estuches azúcur, 38 cuarterofas miel do purga. De Rio la Palma gol. Angelita, pat. Felin, con 800 sacos carbon."
+    },
+    {
+      "temp_key": "HAB_070989",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cabañas gl. Caballo Marino pat. Lopez, 393 cajas azúcary 16 pipas aguardiente. De la Teja gol. Castilla, pat. Roja, con 500 cajas azúcar. De Cárdenas gol, Trinidad, pat. Martorell, con 230 cajas y 20 bocoyes azúcar. De la Teja gol. Dos Soflas, pat. Coyula, con 351 cajas, 10 estuches azúcur, 38 cuarterofas miel do purga. De Rio la Palma gol. Angelita, pat. Felin, con 800 sacos carbon. De la Teja gol. Especulacion, pat. Labusta,con 600 sacos carbon."
+    },
+    {
+      "temp_key": "HAB_070990",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Del Corojal gol. Ntra. Sra. del Cáamen, pat. Dopico, con 700 sacos carbon."
+    },
+    {
+      "temp_key": "HAB_070991",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De la Teja gol. Sofla, pat. Ferrer, con 800 sacos carbon."
+    },
+    {
+      "temp_key": "HAB_070992",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De la Teja gol: Britannia, pat. Rivas, con 600 sacos carbon"
+    },
+    {
+      "temp_key": "HAB_070993",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sonda de Campeche, viv. Comota, pat. Ezequiel.com 500 pescados vivos, 12 qtls. Idem salado."
+    },
+    {
+      "temp_key": "HAB_072223",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Calbarleng. Daniel p. Rodriguez, 1200 ostaquillas do carrots, 236 paquetes tablilla, 170 caballos lefin, 100 sacos carbon, 98 sacos cáscara de mangle, 45 cueros al pelo, 1 caja cera. 12 ancos cacao, 7eacos frijoles, 3 postigos ocuJe, b palos labrados y 12 docenas esponjas."
+    },
+    {
+      "temp_key": "HAB_072224",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Casos de Barlovento viv. Félix p. Marrero 500 pescados vivos."
+    },
+    {
+      "temp_key": "HAB_072225",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Sonda de Campecho vivero Carlota Brito 500 pescarlos vivos."
+    },
+    {
+      "temp_key": "HAB_072226",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sonda de Campocho vivero Habanero p. Martinez, 500 pescados vivos."
+    },
+    {
+      "temp_key": "HAB_072227",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sonda do Campeche vivero Monroe pat. Osorio 500 pescados vivos."
+    },
+    {
+      "temp_key": "HAB_072804",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Santiago de Caba y escalae vapor Cuba, cap. Arria1997 cueros, 40 sacos café, 278 id cacao, 200 gar. gine. fardos sue a 6 bar, coña, caja con 5 quintales te. ja za banizada. I caja libros de uso, id con 6 piezas ri cazador, til ropa de uso, 4 bar, aceite de coco, 9 sa cos sal."
+    },
+    {
+      "temp_key": "HAB_072805",
+      "note": "Esta entrada no tiene el parsed text, hay que rehacer el cargo_list",
+      "parsed_text": "De Cayos do Barlovento vivero Ramoncita, p. Visoso, la-tre."
+    },
+    {
+      "temp_key": "HAB_072806",
+      "note": "Esta entrada no tiene el parsed text, hay que rehacer el cargo_list",
+      "parsed_text": "De idem vivero Esperanza, p. Vazquez, 500 pescados vives y 6 qles. id salado"
+    },
+    {
+      "temp_key": "HAB_072807",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De idem vivero Dolores, p. Arcane, 500 pescados viTOR."
+    },
+    {
+      "temp_key": "HAB_072808",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De idem vivero Angelita, p. Lopez, 500 pescados vi. vot"
+    },
+    {
+      "temp_key": "HAB_072809",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De la Toja g. Castilla, p. Rojas, 100 palos cedro, caoba y madera dura"
+    },
+    {
+      "temp_key": "HAB_072810",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De San Cayetano, Rio Blanco y Bahia Honda vapor Bahia Hondo, cap. Cusi 712 tercia tabaco"
+    },
+    {
+      "temp_key": "HAB_075622",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Caibarlon gol Cuatro Ilijos, p. Morales, C00 caballos leña, 500gr. cáscara mangle, 115 cueros 30 ar. cera, 24 docenas serons de no, 5 armaduras de catro, 1 fuello y 1 banos de platero."
+    },
+    {
+      "temp_key": "HAB_075623",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Deidem gol Gorrion, p. Santa Marina, 500 docenas espon jas, 410 cuoros, 151 camones, 15 limones, 17 ojes para car. reta; 17 rayos para id. 16 pórtigoa, 11 pales madera, 12 sacos café, 11 c. vino. 9 c. asa. 5 piezas maja zuay cao bay 12 tiranton03, 1 caja y 5 sacos cera, 1 caja sombrorog."
+    },
+    {
+      "temp_key": "HAB_075624",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sagua la Grardo gol Sagira, p. Ferrer, 4000 tiras y 1000 dcceuss soga majagua, 100 arada, so tercios majagua blanca, 16 ar. cera, 1 palos labrades do júcaro, 9 esfacas id. 3 tercerolas miel de abejas, 3 garraiones mela do."
+    },
+    {
+      "temp_key": "HAB_075625",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Da Sierra Morena gol Maria, p. Paula, 500 cajas azú car."
+    },
+    {
+      "temp_key": "HAB_075626",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do idem gol. Sufis, p. Gonzalez, 500 e. azúcar."
+    },
+    {
+      "temp_key": "HAB_075627",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas gal Antonia, p. Martin, 3.0 cajas azúcar."
+    },
+    {
+      "temp_key": "HAB_075628",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De ilem gal Joren Gertradis, p. Roselló, 430 cajas azúcar."
+    },
+    {
+      "temp_key": "HAB_075629",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De idem berg. gol Tenerife, p. Morono, 380 bocoses y 500 c. azúcar."
+    },
+    {
+      "temp_key": "HAB_075630",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Matanzas gol Elsira, p. Rodriguez, 600 cajas azú car."
+    },
+    {
+      "temp_key": "HAB_075631",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Del Corojal gol Ntra. Señora del Carmen, p, Dapico, 600 secos carbon."
+    },
+    {
+      "temp_key": "HAB_075632",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Del Mariel gol Altagracia, p. Gonzalez, 300 c. azúcar, 20 pipas aguardiento."
+    },
+    {
+      "temp_key": "HAB_075633",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De idem gel Quintina. p. Mendez, 320 c. azúcar."
+    },
+    {
+      "temp_key": "HAB_075634",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De idem balandro Fernandita, p. Durán, 215 caballos leña."
+    },
+    {
+      "temp_key": "HAB_075635",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Baracoa bots Cecilia Manuela, p. F'error, 36 bocoyes miel de purga."
+    },
+    {
+      "temp_key": "HAB_075636",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De la Teja gol Josefa, p. Gali; 600 sacos carbon."
+    },
+    {
+      "temp_key": "HAB_075637",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Cayos do barlovento vivero Paco p. Deogracias con 500 pescados vivos."
+    },
+    {
+      "temp_key": "HAB_075638",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De idem gol Concha, d. Erteiro, 509 pescados vives, 12 qt. Id. salado."
+    },
+    {
+      "temp_key": "HAB_075639",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De idem gol Dolores p. Leito. 500 pescados vivos."
+    },
+    {
+      "temp_key": "HAB_075640",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do idem gol San Carlos, p. Montoro, 500 pescados vi503."
+    },
+    {
+      "temp_key": "HAB_075641",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do idem gol Feliz, p, Erteiro, 500 pescados vivos."
+    },
+    {
+      "temp_key": "HAB_075642",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sonda de Campecho vivero Cometa, p, Armas, 500 pescados vivos:"
+    },
+    {
+      "temp_key": "HAB_075643",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De la Dominica gol Isabelita. p: Lopez, 190 cajas azú car:"
+    },
+    {
+      "temp_key": "HAB_077033",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Santiago do Cuba y escalas vapor Pájaro del Occano, cap. Llovet, 1152 tercios tabaco, 2 sacos cafu, 1 c. con una carretela, 2 c. sombreros, 1 cajon tabaco, 1 c. dulce, 1 cajon dulce y tabacos, 1 c. semillas del pais, 1 c. aceito regonerado, 2 c. ofectos del cable submarino. 1 garrafou aguardiente, 1 saco conchas de carey, 4 fardos con 50 cabezas suela y 1 caballo."
+    },
+    {
+      "temp_key": "HAB_077034",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Cárdenas vapor Comanditario, cp. Jofre, 10 tercios suela y vaquota, 8 sacos carbon, 2 sacos viaudas, 1 c. huevos, 1 barril cerveza, 1 c. papel impreso, 1 c. herramientas, 1 barril marcas para cigarros. 1 barril juguetes do plomo, 1 c. muestras azúcar y 1 c. sombreros."
+    },
+    {
+      "temp_key": "HAB_077035",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Matanzas gol. Margarita, pat. Carbonell, 10,000 ar. tasajo."
+    },
+    {
+      "temp_key": "HAB_077036",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Jaruco gol. Jaruqueña, pat. Viera, 58 pipas aguardiente, 2 calones de huevos y 1 trozo madera."
+    },
+    {
+      "temp_key": "HAB_077037",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do la Mulata gol. Segunda Rosa. pat. Viña, 1000 sacos carbon."
+    },
+    {
+      "temp_key": "HAB_077038",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Del Mariel gol. Conchita, pat. Vilasuso, 105 pipas aguardiente, 40 sacos lana miraguano, 1 centrifuga y 1 equipaje usado."
+    },
+    {
+      "temp_key": "HAB_077039",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Del Mariel y Banes balandro Fernandita, pat. Duran, 8000 ladrillos del pais, 45 sacos, lana miraguano y 3 llos cora."
+    },
+    {
+      "temp_key": "HAB_077040",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De la Sonda de Campecho viv. Concha, pat, Martin, 500 pescados vivos."
+    },
+    {
+      "temp_key": "HAB_077041",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De la Sonda de Campecho viv. Aguila, pat. Osorio. 500 pescados vivos y 200 qts. Id. salado."
+    },
+    {
+      "temp_key": "HAB_077497",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Santiago de Cuba y escalas vapor Barcelona, cap. Lastitegui, 1663 cueros al pelo, 29 sacos maiz, 14 terce rolas sebo, G bar. aceite de coco, 2 lids con 25 cabezas suea. 2 cajas quescs, 2 cajas equipos militares, 2 fardos con 636 frazadas, 1 caja con 20 piezas orea do hilo, 1 barril seboy 1 caja con 3 piezas paño uegro."
+    },
+    {
+      "temp_key": "HAB_077498",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sagna la Grande pail. Prosperidad, p. Ventura. 400 caballos leña, 200 varas madera dura y 30 catacas de jácaro."
+    },
+    {
+      "temp_key": "HAB_077499",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Rio de la Palma g. Trinidad, p. Martorell, 9[0 sacos carbon"
+    },
+    {
+      "temp_key": "HAB_077500",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De la Teja g. Diana, p, Martinea, 600 sacos carbon"
+    },
+    {
+      "temp_key": "HAB_077501",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De idem g. Sofia, p. Ferrer, 1000 sacos carbon"
+    },
+    {
+      "temp_key": "HAB_077502",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do i. g. Habanera, p. Montero, 600 sacos carbon"
+    },
+    {
+      "temp_key": "HAB_077503",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cayos de Sotavento vivero Segunda Polonia, p. Vazquez, 500 pescados vivos"
+    },
+    {
+      "temp_key": "HAB_077660",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Santiago de Cuba berg. Carlitos cap López: 800 gar. ginebra, 386. café, s bocs, aguardiente, 2id rom, 6.0 en fietes acritunas, 2001! atin, 2 c. fideos, 4 c. chorizos, 30 c. frutas"
+    },
+    {
+      "temp_key": "HAB_077661",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sierra Morena g. Rosaura p. Diaz, 1000 sacos carbou."
+    },
+    {
+      "temp_key": "HAB_077662",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sierra Morena gol. Angelita p. Marquez: 800 s. carbon."
+    },
+    {
+      "temp_key": "HAB_077663",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De a Teja gol. Manuela de Sagua p. Ros, 800 s. carbon"
+    },
+    {
+      "temp_key": "HAB_077664",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Santa Cruz bai. Hilario, p. Colomar-Lastra"
+    },
+    {
+      "temp_key": "HAB_077665",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cayos de Barlovento viv. Quince de Mayo p. Mandui Пo: 500 mercados vivo3"
+    },
+    {
+      "temp_key": "HAB_080087",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Caibarion g. Daniol, p. Lopez. ECO estacas para carreta. 400 docenas esponjas, 200 paquetes tablil's) cuaros, 50 docenas cocès, 40 paloa lebrades 8 tebala sardinas, 2 tacos frijoles, 2 azcos avellanas, 2 c. palekichonca, 2 sscos y 1 c. cera, 1 tercerola y i barril sebo, 10. champa y1 bocoy carbon."
+    },
+    {
+      "temp_key": "HAB_080088",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De la Teja g. Maria, p. Planell, 600 a. carbon."
+    },
+    {
+      "temp_key": "HAB_080089",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "To Rio de la Palma g. Margarita, p. Pajol, 600 e. do ca: bon."
+    },
+    {
+      "temp_key": "HAB_080090",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Cabatas g. Cefiro, p. Rodriguez, 300 c. y 10 becoyes azúcar y 10 pipas aguardiente"
+    },
+    {
+      "temp_key": "HAB_080091",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cabañas g. Maria, p. Cervors, C65 c. aziicar."
+    },
+    {
+      "temp_key": "HAB_080092",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Del Mariel guairo Salvo Virgen Mati, p. Planell, 300 caballo leña."
+    },
+    {
+      "temp_key": "HAB_080093",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Jaimanitas bote San Anselmo, p. Sorá, 900 Jadril'os."
+    },
+    {
+      "temp_key": "HAB_080094",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cabañas balandro Antofiloa, p. Paz, 70 8. carbon."
+    },
+    {
+      "temp_key": "HAB_080530",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Santiago de Caba y escalas vapor Clara, cap. Mas, on 5 sares cafe, 55 idem ocess, 14,000 plátanos, 41 seron ilm, 469 cueros al pele, 15 barriles sebo, 4 fardos suela dejas con 2 boonyes do bacalao, 11 idem mármoles, 7 butos much!cs, 2 barriles y 1 terosrola naranjas, 1 cajislatado géneros, 1 baul tabacos, 1 idem sombrorcs, I cria papel, I idem medicinas, 1 idem porfomoría."
+    },
+    {
+      "temp_key": "HAB_080531",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sagua la Chica g.. Antonia, p. Hernandez, con 36 catacas de jácaro, 2 arabos, 2 atravess fica"
+    },
+    {
+      "temp_key": "HAB_080532",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sierra Morona g. Sofia, p. Gonzalez, con 500 cajas de azúcar"
+    },
+    {
+      "temp_key": "HAB_080533",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De la Toja g. Isabel Segunds, p. Badia, cɔn 200 sacos carbon"
+    },
+    {
+      "temp_key": "HAB_080534",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas g. Tres Marias, p. Perelló, con 369 cajas de azacar, 30 bocoyos miel do purga"
+    },
+    {
+      "temp_key": "HAB_080535",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "D. Matanzas g. Elvira, p. Rodriguez, con 4000 arrobas de tajo, 100 barrilea cerveza 3 seronos guano"
+    },
+    {
+      "temp_key": "HAB_080536",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De San Cayetano Rio Blanco y Babia Honda vapor Bah'a Honda, cap. Cusi, con 94 torcios de tabaco, 12 sacos carbon, 30 ejes de hierro, 4 llantas de carretas y 2 cajas azúcar"
+    },
+    {
+      "temp_key": "HAB_080537",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Del Morrillo g. Feliz, p. Villa, con 260 sacos carbon, 220 idem cáscara mangle y 200 caballos leña."
+    },
+    {
+      "temp_key": "HAB_080538",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Dú la Mulata g. Especulacion, p Suao, con 600 sacos carbon, 40 garraiones miel do abejas y 6 arrobas cera"
+    },
+    {
+      "temp_key": "HAB_080539",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Dol Mariol g. Altagracia, p. Gonzalez, con 80 pipas.de aguardiente"
+    },
+    {
+      "temp_key": "HAB_080540",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Matanzas g. Doña Maria, p. Llorca, en lastre."
+    },
+    {
+      "temp_key": "HAB_080567",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De las Tunas de Zaza g. Natividad Alvarez 390 oneros al pelo, 165 i. salado, 03 pp. againdiente, 3 c. y 2 boroza, teres, milde abojas, 2 1d. sabo."
+    },
+    {
+      "temp_key": "HAB_080568",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Del Corjal gol. Jsef. p. Fernandez. 590 sacos carbon."
+    },
+    {
+      "temp_key": "HAB_080569",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "DeCirdenss g. Panchita p. Aleman, 200 cuarterolas miel do purga, 3 los sacos vicios"
+    },
+    {
+      "temp_key": "HAB_080570",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Segna la Grande g. Arane na p. Alemañ?!00 vɛr: 8 tabla cedro, 200 varas madera labrada, 150 palos ara. bo. 52 estacas."
+    },
+    {
+      "temp_key": "HAB_080571",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Rio de la Palma g. Josefs p. Almanza 600 sac03 c.r bon."
+    },
+    {
+      "temp_key": "HAB_080572",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Da Sierra Morena g. Maria p. Cabrer 500 cajas >zúCr."
+    },
+    {
+      "temp_key": "HAB_080573",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Doa T ja g. Castilla p. Rojas (ɛð c. azúcar."
+    },
+    {
+      "temp_key": "HAB_080574",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De it. g. Dorotea D. Torres, 330 Am"
+    },
+    {
+      "temp_key": "HAB_080575",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Da Bacoa pail. Flor de la Mar p. Cats; 31 mil plataro³, 4000 coco, 100 bar. aceito de coco, 27 radimos dáties."
+    },
+    {
+      "temp_key": "HAB_080576",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Caibarien gol. Niño, pat. Selles-11s reses, 400. cueros al pelo, 25 caballos leñ³."
+    },
+    {
+      "temp_key": "HAB_080715",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Caibarien, g. Desengaño, p. Sanchez, 530 docenes espo jas. 200 cacros al po'o, 100 s. cáscara mangle, & c. bacalao, 6 ostaches broa, tabales sardinas, 3 hoscales 3 boc. 3 c. lezas y cristales, 28erones pencas do guano, 10. y seron cera."
+    },
+    {
+      "temp_key": "HAB_080716",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Tej,g. Josefa, p. Almansa. C03 s. carbon"
+    },
+    {
+      "temp_key": "HAB_080717",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Da O.tigosa, bote Cecilia Manuela, p. Perora, 18 cuartor las miel de purga"
+    },
+    {
+      "temp_key": "HAB_080718",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Jaimanitas, bdro. Fernandito, p. Duran, 8,000 tejas."
+    },
+    {
+      "temp_key": "HAB_080719",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Santiago do Cuba y escalas, vap. Cuba, cap. Arriaga, 17.000 platanos, 355 cueros, 121 8. café, 33 bultos muebles. 16 s. cacao, 23 seronos y 128 cocos, 18 racimos plátanos ditiles, 15 tercios oera, 9 tercerolas sebo, 5 fardos suela, 1 c. montoras, 1 þarril mangos, 1 o. tccinęta, 1 o. papɔlerias re farceria"
+    },
+    {
+      "temp_key": "HAB_080720",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Santa Cruz, baro. Nuevo Hilario, p. Colomar, 121 oazúcar."
+    },
+    {
+      "temp_key": "HAB_081248",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Santiago de Cuba y escalaa yap. Clara cap. 1.ómus 14 mil p'átanos, 1863 caeros al polo 103 s. café 6) bar. acei to de coco, 31 tercios cera blanca 30ld, tabaco 23 bar. 80bo, 6 btos, muebles 5 o. libros, 48, cacao 2 c. arreos, 1 car ruago, 1 coche 1 bar plátanoa, 1 o, sombreros, 1 o. jabones, 1 bar, harina. 1 fardito listado, 1 fardo calzado, 1 Ho Jibos"
+    },
+    {
+      "temp_key": "HAB_081249",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Da Caibarien g. Leonlla p, Alvuerne, 400 torca tabaco 400 doosnas esponjas 200 varaa madera, 200 cueros al polo, 150 8.04scara de mangle, 3 torcs. azúcar."
+    },
+    {
+      "temp_key": "HAB_081250",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "1 Cardonas g. Trinidad p. Sarra, 147 cuarts. y 16 bocoves miel de purga, 13 c- cobro viejo"
+    },
+    {
+      "temp_key": "HAB_081251",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Del Morrillo bote N. S. del Cármen p, Tato 400 qq. o osra mangle, 140 s, carbon"
+    },
+    {
+      "temp_key": "HAB_081252",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sonda do Campeche viv, Julin p, Betancourt 500 pescados vivos."
+    },
+    {
+      "temp_key": "HAB_081810",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas vapor Cárdenas, cap. Garroton, 1 o. ƒ zácar, cuartos y 3 barriles vino, 16 c. bagalpo, 1 carruajs, 1 c. balanzas, fardos ferretoria, 1 barril chapapote, 2 c. efectos de uso, 1 lio seronca, 1 barril efectos."
+    },
+    {
+      "temp_key": "HAB_081811",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Del Morrillo g. Modesta, p. Perez, 300 palos maleras del palsy 60 caballos leña."
+    },
+    {
+      "temp_key": "HAB_081812",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do les Perros g. Daniel, p. Pargas, 99 retes,"
+    },
+    {
+      "temp_key": "HAB_081813",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De la Teja gel Josefa, pat. Almanza, 600 sacos carbon."
+    },
+    {
+      "temp_key": "HAB_081814",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Mantua g. Cuba, p. Torres, 800 sacos carbon, 200 arrobas cera, 25 idem lina miraguano y 15 garrafonts miel do abejas."
+    },
+    {
+      "temp_key": "HAB_081815",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De la Mulata g. Especulacion, p. Saao, 600 sacoз carbon."
+    },
+    {
+      "temp_key": "HAB_081816",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Moron g. Agulla de Oro, p. Marin, 500 cueros al polo, 120 caballos lefia y '100 re804."
+    },
+    {
+      "temp_key": "HAB_081817",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Da Santiago do Caba y escalas vapor Mootezuma, cap. Llovet 1,01ercios y lo. tabaco, 322 oneros, 31 barriles aceito de coc> 3 barriles se o, 3 lios suela, 2 c. efectos de uso, 1 c. aceite de coco, 1 barril ñamo³, 1o. casimir y 1 c. forretoria."
+    },
+    {
+      "temp_key": "HAB_081995",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "piezas que componen una máquina, 600 cueros, 508 eseras do guano, 192 mazos tivision, 185 caballos majagua, 100 810 8 oston, 24 cajas oofing, 11 osjas muebles de uso 10 gorras de militar, 3 atedos ropa, 1 pipa, 2 medias id. 1 tercerola sebo, 2 cascos cobro viejo, 1 barril palanganas de lo a De Matanzas galeta Dos Hermanar, patron Vlaquerra. 1000 ar tarajo, 800-jaa azdoar."
+    },
+    {
+      "temp_key": "HAB_081996",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Mari-l goleta Justios. patron, Perez, 243 orjas a zúcar, 11 ipts guardiente."
+    },
+    {
+      "temp_key": "HAB_081997",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Mariel guairo Salve Virgen Maria, patron Planell, 330 cabal e leña, 30 zacos carbon, 30 ar. oera."
+    },
+    {
+      "temp_key": "HAB_081998",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Santiago de Cuba berg. Han José, cap. Aduris, 80:0 cocos secor, 36 jaulas con 90 canarios y jugueros, 9 ŷ sacos Dastañas, Giaulas con 6 pares palomas."
+    },
+    {
+      "temp_key": "HAB_082038",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sagua de Tánamo y Matanzas g. Flor de Llanes . Hernand. z, 2000 cccos, 211 torcios tabaco, 30 bar. ha ina, 21 oufistes aceitunas, 14 serones tasajo, 12 ojsbom piezas madera dura, 4 c. agua florida, 3 pipaз vino, us arril id, o. eombreros 14 pps, aguardient."
+    },
+    {
+      "temp_key": "HAB_082039",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sierra Morens bote Angelita, p. Cabrera, 123 ca allos leña y 168 carbon."
+    },
+    {
+      "temp_key": "HAB_082040",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Matanzas g. Amalis, p. Belfat, 400 o. azúcar y 10-oos miel de purga."
+    },
+    {
+      "temp_key": "HAB_082041",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Del Mariel g. Conchita, p. Vilasuso, 360 o. azúcar y 30e ortes de caja."
+    },
+    {
+      "temp_key": "HAB_082042",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Jaruco g. Jaruqueña, p. Viera, 46 pipas aguar Hente."
+    },
+    {
+      "temp_key": "HAB_082043",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas vap Cárdenas, cap. Garreton, 1100 cajas zúcar, 4 lios suela y vaqueta, 1 o. ropa y una oɔja” do erro."
+    },
+    {
+      "temp_key": "HAB_083605",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Nuevitas, pailebot Emilia, p. Rivas, 1059 cueros, 170 esteras de guano, 24s atados niajagua, 60 reses. 10 saCos carlon, 14atados guano, 1 bocoy cobro viejo, 1 mula, 1 caballo."
+    },
+    {
+      "temp_key": "HAB_083606",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Nuevitas, gol Dichosa, p. Pellicer, GO resos, 10 caas frutas, 1 barril vino, 1 c. calzoncillos."
+    },
+    {
+      "temp_key": "HAB_083607",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Sagua la Grande, gol. Ramoneita. p. Cabral, 2000 sacos arbon."
+    },
+    {
+      "temp_key": "HAB_083608",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Cardenas, gel. Juanita, p. Besel, 600 cajas de azúar"
+    },
+    {
+      "temp_key": "HAB_083609",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Teja, gol. Diana, patron Rodriguez, 600 sacos de aben."
+    },
+    {
+      "temp_key": "HAB_083610",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Teja. g. Josefa, patron Almansa-600 sacos dearbon."
+    },
+    {
+      "temp_key": "HAB_083611",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas, gel. Rozita, patroa Dardet-520 cajas de azúcar."
+    },
+    {
+      "temp_key": "HAB_083612",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Santa Cruz, balandro Nuero Hilario, p. Pujol, 150 anegas maiz."
+    },
+    {
+      "temp_key": "HAB_083613",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cayos de Sotavente, vivero Viva, p. Gonzalez-en sire."
+    },
+    {
+      "temp_key": "HAB_085174",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Nuevitas gol. Adela, pat. Torres, 75 cueros: 50esteras guano yarey, 230 atados majagua, 17 tercerola sebo, 4 cuarterolas, 2 cascos 1 o. efectos de ferreteria 1 casco, 1 barril y 1 cuarterola cobre viejo. 1 c. ropa, 1 c con una romana. 1 Feron sacos."
+    },
+    {
+      "temp_key": "HAB_085175",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sagua la Grando gol. Ramoncita, pat. Ventura 2000 a. carbon."
+    },
+    {
+      "temp_key": "HAB_085176",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Carahatas gol. Trez Hermanas, pat. Lopez, 500 c y 20 estuches azúcar, 304 tercios tabaco, 150 radios de carrota. 17 pps. aguardiente; 3 maletas y 2c. ropa usa da, 1 cajita inaquinaria."
+    },
+    {
+      "temp_key": "HAB_085177",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Dola Teja gol. Doroten, pat. Torres, 330 c. azúcar."
+    },
+    {
+      "temp_key": "HAB_085178",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas gol. Rosita, pat. Dardet, 320 e. azúcar, c. ropa usada y varios muebles."
+    },
+    {
+      "temp_key": "HAB_085179",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Jaruco gol. Jaruqueña; pat. Perez, 260 s. maiz, 19) c. azúcar"
+    },
+    {
+      "temp_key": "HAB_085180",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Hiuojal gol. Potosi, pat. Bernaza 60. carbon, 3tercios tabaco."
+    },
+    {
+      "temp_key": "HAB_085181",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Morrillo gol. Britannia, pat. Bernaza, 600 »×, , car bon."
+    },
+    {
+      "temp_key": "HAB_085182",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Bahia Honda gol. Panchita, pat. Pacheco, 300 qil cáscara mangle, 200 8. carbou, 200 caballos lena."
+    },
+    {
+      "temp_key": "HAB_085183",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Clenfuegos berg. San Bruno, cap. I.lovet, 130 bls . nueses, 100idem hartua. 225 cuñotes aceitunas, 636 gar ratones aceitunas, 20 bls. y 6 pps; vino. 23 bls. Idem Ma laga, 40 gfns. almendras, 82 o. frutas, 30 s. garbanzos, boys. y 1o. cera, 55 latas almendras, 20 c. licores, 6 medias o. aceite francés 5o. pimenton, 2 c. to"
+    },
+    {
+      "temp_key": "HAB_085184",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De San Cayetano, Rio Blanco y B. Honda vap. Bahia Honda, cav, Cusi, 1147 tercios tabaco, 212 c. azflear. 2 arrobas cera."
+    },
+    {
+      "temp_key": "HAB_088950",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Gibara gel. Matilde, pt. Calvo, con 815 8ac03:00 sorenos maiz, 200 qts. names. 46 caoros, 10 barriles almiden, 3 fardoa picadura, 3 cajas ropa, 3 barriles limonoe, cajas quincalla, 2 barriles sebo, 14 litres, 1 caja medicina."
+    },
+    {
+      "temp_key": "HAB_088951",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Daibarien y Sagala Grande vapor Nuevo Almendare, ep. Voza, 461 tercios tabaco. 3 cajas cera, 2 cajas tardestop, 2 cajty 2 bocoyos azúcar 1 banl rope."
+    },
+    {
+      "temp_key": "HAB_088952",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Des Parcag d. niel, pt. Morales, con 500 cabalol."
+    },
+    {
+      "temp_key": "HAB_088953",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Playas de Sandasa gd. Providencia, pt Prats con >0) toreies majagua, io caballoa leña, 11 piezas maderas. 40 pipas aguard ente. 1 bucoy fectos,"
+    },
+    {
+      "temp_key": "HAB_088954",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cardenas gol. Generala, pt. Jn.n, con 250 caja³ y 10 becsanúar."
+    },
+    {
+      "temp_key": "HAB_088955",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas gol Nnera Resita, pt. Juan, con 100 cajust becoyejamiear."
+    },
+    {
+      "temp_key": "HAB_088956",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Da Cardeaas gol. Victoria, pt. Fadaró, con 540 cajas SZA.."
+    },
+    {
+      "temp_key": "HAB_088957",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cardonas gol Joaquina, p. V.zaez, con 603 CRlazúrar."
+    },
+    {
+      "temp_key": "HAB_088958",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cardenas gu Cho. pr. Cueves com 630 cajes azúcar."
+    },
+    {
+      "temp_key": "HAB_088959",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas gol. du en Pilar, pt. Alemañy, con GCO caina azúcar."
+    },
+    {
+      "temp_key": "HAB_088960",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Cárdenas gl. Ties Teresis pt. Ensonat, con 600 cajaa azúcar."
+    },
+    {
+      "temp_key": "HAB_088961",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cardenas gol. Mercedita, pt. Herrera, con 500 cajas y 20 bocoyes azúcar."
+    },
+    {
+      "temp_key": "HAB_088962",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Cardenas gol. Jóven Carlota, p Basilio, con 500 caja azúcar."
+    },
+    {
+      "temp_key": "HAB_088963",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Matanzas gal. Emilia, pt: Cobra, 200 cajas azúcar 32 boruyor concentrado, 21 piedras dsfregar."
+    },
+    {
+      "temp_key": "HAB_088964",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Pierto Escondido gol. Paorto Escendi to. p. Perrer, con 125 becas escortado."
+    },
+    {
+      "temp_key": "HAB_088965",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Canasi got . Nabas, pt Suazo, con 160 bocos escon contrade."
+    },
+    {
+      "temp_key": "HAB_088966",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Da Ma'un gol. Cuba, pt. Felicó, cont(0sacos car- ) bon. 14 garatonca miel de abejas."
+    },
+    {
+      "temp_key": "HAB_088967",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cabañas gol. Cabello Marino, pt Lopez, con 330 scar 21 sacos enf, 1 pipas aguardiente."
+    },
+    {
+      "temp_key": "HAB_088968",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "DaCabañas. Jozefa pt. inclan, cer3 0 c>jas y (3 boysazu"
+    },
+    {
+      "temp_key": "HAB_088969",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Cabañas gel Cédre, pt. Rodriguez, con 370 cajas azne.r. 40 pipas aguardiente."
+    },
+    {
+      "temp_key": "HAB_088970",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "D Malog V:conta, p. 1, con 250 cajas arúCar"
+    },
+    {
+      "temp_key": "HAB_088971",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Dal Marit gl. Altagracia p. 3onzalez, con 357 jsa zúcar, 5em maquinaria."
+    },
+    {
+      "temp_key": "HAB_088972",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas borg. gol. Amistad, p. Barrera, con 800 cajas azúcar."
+    },
+    {
+      "temp_key": "HAB_088973",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas gol. Ceferina, pt. L'abres, con 660 cajas azúcar."
+    },
+    {
+      "temp_key": "HAB_088974",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas gol. Jnanita, pt. Rosch, con 600 cajas azúcar."
+    },
+    {
+      "temp_key": "HAB_088975",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Cárdenas gol. Rosita, pt. Dardet, con 520 cajas azúcar."
+    },
+    {
+      "temp_key": "HAB_088976",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De las Tauaa gol. Natividad, pt, Alvarez, con 200 plpas aguardiente, 44 cneros, 24 caballos leña, 12 cajas azúcar, 6 barriles y 1 torcarola miel, 4 barriles galletas, 3 cajitas mnostras azúcar, 1 saco cera, 1 fardo sorones."
+    },
+    {
+      "temp_key": "HAB_088977",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cirdonas gol. M del Carmen, pt. Martin, con C00 cajas azúcar."
+    },
+    {
+      "temp_key": "HAB_088978",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cardenas gol. Araucana, pt. Bosch, con 410 cajas azúcar."
+    },
+    {
+      "temp_key": "HAB_088979",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sierra Morena gol, M. Josefa, pt. Hernandez, con 720 cajas azúcar."
+    },
+    {
+      "temp_key": "HAB_088980",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sierra Morena gol. Union, pt. Bosch, con 800 cajan azúcar."
+    },
+    {
+      "temp_key": "HAB_088981",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Cardonas gol. América, pt. Coyula, 2000 arrobas y 138 sorones tasajo, 200 aacos arroz, 47 cajas aguardiente de Islas, G cajas vino, 1 idom tocineta, i idem longanizas litem salchichon, 1 idem higos. 1 idem cera."
+    },
+    {
+      "temp_key": "HAB_088982",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cabañas gel. Mannola, p. Arosha, con 400 cajas a: úcar."
+    },
+    {
+      "temp_key": "HAB_088983",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Dolorita, pt. Monta, con 36 quarterolas miel de purga, 14 boooyes maзcabado, 19 idem concontrado, 14 pipas aguardiento."
+    },
+    {
+      "temp_key": "HAB_089638",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Santiago de Caba y escalas vapor Saratoga capitin Gana: 400 galones y 100 garrafoues ginebra, 112 reees, 1000 paqnites majagas, 51 bles. aceite de cero, 5: sacos maz, 111 eneroa. 36 colchonetas, 100 c. na hocoy rom, 20 c. coñao, 27 s. cacao, 10 tercios y fardos tabaco, 35 torcorolas eobo, 11 snoos garbanzos, 25 80rones cccos, 12 bles. y 2 cajas limones, 16 pp aguadiente, 5 o. efectos, 5 barriles y una pipa viuo, 3 barriles vinagre, 1 barril y 1 caja anaoabuita. 1 c. quesos, 1 CASCO ferreteria, 3 osjas ropa. 1 fardo alf imbra, 5 cajas tabacos, nos cola picadara, 3 fardos lona, 7 trcics cocera, 3 8. café, 3 blee, cigarios, 1 e. calzado, un tabal guayabas, 1 o. dulce."
+    },
+    {
+      "temp_key": "HAB_089639",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Bahla Honda g. Mercedita, p. Fo: rer; 261 c. azi. car, 8 pp aguardiente."
+    },
+    {
+      "temp_key": "HAB_089640",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cabañas g. Caballo Marino, p. Lopez; 240 c. azúcar 35 pp agaardiente."
+    },
+    {
+      "temp_key": "HAB_089641",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do S. Morena g. Maria Josefs, p. Hernander; 720 czjas azúcar."
+    },
+    {
+      "temp_key": "HAB_089642",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De idem gol. S fia pat. Gonzalez; 500 cajas do azúCAT."
+    },
+    {
+      "temp_key": "HAB_089643",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Dy la Teja g. Porotea, pat. Navarro; 310 caj azDe Klo do la Pa'ma g. America, p. Casule; 20,000 ladrillos, 40 paloa m doia dara."
+    },
+    {
+      "temp_key": "HAB_089644",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De idem gol San Francisco, pat Savchez; GCO Dacos carbon."
+    },
+    {
+      "temp_key": "HAB_089645",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas g. Tres Teresas, p. Enechat: 4-3c. azúzar, 60 bocs. concentrado."
+    },
+    {
+      "temp_key": "HAB_089646",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Deld. g: Anita p. Fariña; 880 o. azúcar."
+    },
+    {
+      "temp_key": "HAB_089647",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De idem g. J. Pilar p. Alemany; 600 c, azúcar"
+    },
+    {
+      "temp_key": "HAB_089648",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Deid. g. Mercedita, p. Herrera, 500 o, azúcar."
+    },
+    {
+      "temp_key": "HAB_089649",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Matanzas g. Dos Hormanas, p. Visqnera; 1500 atrobas tasajo, 00 o. azúcar, 44 bocs. concentrado, pp. jahop, 1 terclo coyunda."
+    },
+    {
+      "temp_key": "HAB_089650",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Canasi g. Sabas pat. Suazo; 325 cajas azúcar, 8 pp agnardiente, yarios bultos equipaje."
+    },
+    {
+      "temp_key": "HAB_089651",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Jaruco g. Estrella, p Cuba: 210 c. azúcar."
+    },
+    {
+      "temp_key": "HAB_089652",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Da Santa Cruz g. M del Rosario p. Pojo': 180 fanegas maiz 56 boos ashcar"
+    },
+    {
+      "temp_key": "HAB_089653",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Del Morrillo g. Feliz, pat. Villa; 50 cuartorolas miol de purga; 31 pp aguardiente."
+    },
+    {
+      "temp_key": "HAB_089654",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cabañis g. Manuela, p. Arocha: 403 o. aznoar."
+    },
+    {
+      "temp_key": "HAB_089655",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De idem g. Maria p. Corvera; 220 pp agnardiento."
+    },
+    {
+      "temp_key": "HAB_089656",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Doldem g. Jos fa pat, Inclan; o. 5 Cч. azCAT."
+    },
+    {
+      "temp_key": "HAB_089657",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Deidom g. C(firo, p. Rodrigues: 370 o szúcar, 16 . pp aguardiente."
+    },
+    {
+      "temp_key": "HAB_089658",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Del Mariel gnairo afortunado, p. Tories, (0 caballos leña."
+    },
+    {
+      "temp_key": "HAB_089659",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Banes bote Cecilia Manuela, p. Núñez, 31 bocoyes mancabado,"
+    },
+    {
+      "temp_key": "HAB_089660",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Santiago de Cuba y escalas vap. Clara, cap Rom, 1 c. t bacor, 1 c. quincalla, 20 blea. aceito de coco, 25 bar. frijoles. 1o. iope, 1 c. dulco, 1 reren sarey, 1 idem carne, i bolto ta8ejo."
+    },
+    {
+      "temp_key": "HAB_089661",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Ds Cabaien y Sagua la Grando vap. Nusro A'mendires cau Vegs 10.53 fards ropa, 10 o. muebles; un barril cebolla, 1 llo y 1 o. cobre, 30 pp. aguardiento, ser ones erper Jas, 1 tercercie jamones. 4 A. café, I sa fejolesce a. 2 marquetas id. c. efectes, 1 barril eftes, 154 terciva tabaco."
+    },
+    {
+      "temp_key": "HAB_089662",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Da Cardenas g. Aran : a, Jat. Bos, e cajas do"
+    },
+    {
+      "temp_key": "HAB_089721",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "XAVRADARABO De Santiago de Cuba y escalas vap. Barcelona Citi tan Restra-181 cueros, 46 lios majagua 37 fardos j 33 cajas ropa, 20 tercerolos sebo, 18 cajones fusiles, 6 barriles limones, 2 rollos jarcia, 1 caja efectos 1 o. y un baul poleteris."
+    },
+    {
+      "temp_key": "HAB_089722",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Fto. del Padre gol. Expreso de Gibara, p. Paz14 boooses masoabado y 40 caeros."
+    },
+    {
+      "temp_key": "HAB_089723",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Caibation gol. Daniel p. Mirallos-5.0 caballos de leña, 500 vs. madera, 50 atravesaños, '4 teroa, mlel abeja, 3 estacas juoaro,"
+    },
+    {
+      "temp_key": "HAB_089724",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas gol. Maria del Carmen p. Martin-660 c. azúcar."
+    },
+    {
+      "temp_key": "HAB_089725",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas gol 2 Amistad p. 1ca-50 c. azúcar, 20 palos cedro,"
+    },
+    {
+      "temp_key": "HAB_089726",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas gol. Ceferina p. Colomar-500 cajas azncar."
+    },
+    {
+      "temp_key": "HAB_089727",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas gol. J. Pilar, p. Alemañs-600 c. azucar 200 cortes."
+    },
+    {
+      "temp_key": "HAB_089728",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Matanzas gol. Maria p. Cudillero-100 ar. tasajo; 350 cajas azuisar, 125 pp. aguardiente, 16 barriles cobac tercerolas sebɔ,"
+    },
+    {
+      "temp_key": "HAB_089729",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Jaruco gol. Estrella patron Cobas-210 cajas de azúcar."
+    },
+    {
+      "temp_key": "HAB_089730",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Mantua gol. Francisca Genor p. Febrer-500 sac:s carbon, 250 caballoa leña, 40 yugos, 20 ejes, 20 Jaegos do carrota."
+    },
+    {
+      "temp_key": "HAB_089731",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Mantua gol. Ieabol p. l'erez-03 sacos do carbon."
+    },
+    {
+      "temp_key": "HAB_089732",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Hinojal gol. Justica p. Perez-87 c. azúcar, 75 bocoses miel de parga."
+    },
+    {
+      "temp_key": "HAB_089733",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Ortigosa gol. Bahla Honda p. Pereira-458 o. azúcar."
+    },
+    {
+      "temp_key": "HAB_089734",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Uabañas gol. Josefa p. Inclan-370 c. y 10 bocoyos azúcar."
+    },
+    {
+      "temp_key": "HAB_089735",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cabañas gol. Caballo Marino p. Lopez-100 c. azdcar y 10 pp. aguardiente."
+    },
+    {
+      "temp_key": "HAB_089736",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "DeCabañas gol. Esmeralda p. Rosell6-288 c.y 30 bocoyos asdcar, 100 onarterolas vaoins."
+    },
+    {
+      "temp_key": "HAB_089737",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Del Maalo! gol. Quintina p. Lopez-325 cajas de azúoar."
+    },
+    {
+      "temp_key": "HAB_089738",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Del Mariel gol. Altagracia p. Gonyalex-350 cajas de azúcar, 10 sacos laus de miraguano 59 pipas gaardiente."
+    },
+    {
+      "temp_key": "HAB_089739",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Slerra Morena gol. Union, p. Bosch-8:00. azúcar y nna pipa y un barril cobre viejo."
+    },
+    {
+      "temp_key": "HAB_089740",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Da Signala Grande gol, Carmita p. Martinez-1200 88008 carbon."
+    },
+    {
+      "temp_key": "HAB_089741",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas vap. Comanditario cap. Jofro-260 cajas aticar, 5/ios caoros, 3 tercios vaqueta, 3 c. olgarros, 1 cama hierro, 10 los suela, 3 buitos efectos, fardo ropa, 1 baul vacio, una burra y su orla y un perго."
+    },
+    {
+      "temp_key": "HAB_089742",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Gibara besg. San Antonio cap. Vidal-C62 sacos ma'z."
+    },
+    {
+      "temp_key": "HAB_089743",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Tanas pol. Dalia cap. Caballero-11 pp. aguardiente."
+    },
+    {
+      "temp_key": "HAB_089744",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Santiago de Caba y escalas vap. Moctezuma cap. Llovet-GG Moos cacao; 50 barriles aceite de coco, G8 ver 808, 3 atados, oueros, 2 cajas de tabacos, 1 caja peleteria, una caja con un relej."
+    },
+    {
+      "temp_key": "HAB_090367",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Caibarlea y Sagas la Grande vap. Nuevo Almindaros, cap, Vega, 37 terc. tabaco, 13 c. y 2 fs. me: oaDcire, 6 eer. esponja. 4 racias de coche, 1 c. ferreteria, 1 bani ropa y 1 caballo"
+    },
+    {
+      "temp_key": "HAB_090368",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Signa la Grande Paquote de Sagua, pat. Colomar, 900 daas. Bogas, 150 vs. madera, 63 estacas fúsaro, 3 fde: génoro. 1 o. fósforos, 1 id freзse, I id leche, 1 maleta, y 1 filla de montar"
+    },
+    {
+      "temp_key": "HAB_090369",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Dal Salto gol. Tres Hormanse, pat. Alomans, 600 sacor carbon"
+    },
+    {
+      "temp_key": "HAB_090370",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cardenas gol. Ceferina, pat. Prats. 66) o. azúcar y 10 bar. pos rubia"
+    },
+    {
+      "temp_key": "HAB_090371",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "DaSts. Cruz gol. Rosa.Maria, pat. Mao!p. 300 ç. y 56 boo, mascabado, 100 fan. y 100 saccs maiz, 36 pp. aguardiento."
+    },
+    {
+      "temp_key": "HAB_090372",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Da Jainco gol. Estrella, pat Cebas, 100 fan. maiz y <6 bor. mascabado."
+    },
+    {
+      "temp_key": "HAB_090373",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De las Tonas gol. Angelita, pat. Hernandez 10 plpas aguardiento y 50 010 nes."
+    },
+    {
+      "temp_key": "HAB_090374",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Dla Ortigosa gol Bahia Honda, pat. Perera, 470 cmjan azúcar y 14 pp. aguardiente."
+    },
+    {
+      "temp_key": "HAB_090375",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "1) Babis Honda go'. Bonifacja, pat. Escandell, 220 c. aznicar 20 pp. aguardiente."
+    },
+    {
+      "temp_key": "HAB_090376",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Cabañas gol. Caballo Marino, pat. Lopez, 400 ca. arcar y 12 pp. aguardiente"
+    },
+    {
+      "temp_key": "HAB_090377",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Del Mariel gol. Vicenta, pat. Feliú, 200 eacos y 36 c. azncar, 50 pp. aguordiente"
+    },
+    {
+      "temp_key": "HAB_090378",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Banes boto Cecilia Manuela, pat. Nuñez; 31 boca. mascabado"
+    },
+    {
+      "temp_key": "HAB_090379",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas vap. Comanditarlo, cap. Jofre, 335 cajas azúcar, 4 tero. onoros, 12 pp. aguardiente, 2 c. efectos, I saco montura, 3 c. cigarros, 2 barrilitos dulce, 1 caja muebles. 1 tabla de moss, 1 barra de catre"
+    },
+    {
+      "temp_key": "HAB_090380",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De S. de Cuba y escalas vap. Marsella, cap. San Emete:io, 200 oceros, 114 reses, 100 s. café. 48 id cacao, 9 Heron vacios, 3 mulos, 1 o. efeotos, 1 idy lardo ropa y 1 c. papel"
+    },
+    {
+      "temp_key": "HAB_090381",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Daid gol. Manuela pat. Villamil, 159 res88, 65 btos. carey, bar. aceite de cocs, 20 tero. cera, 6 c. cidra, 3 id pipel,3 8. cominos. 2 c. dulce, 1 id sustancias"
+    },
+    {
+      "temp_key": "HAB_090382",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De S. do Cuba y escalas vap. Caba, cap. Lemus, 82 ahojos, 78. café, 42 id os cao,100 bor. manteca do coco, 5 c.tabacos, 3 id y 1 fio mercanoias, 2 bar. aceite de co co, 2 toros, 1 c. perfumeris, 8 tab. sardinas, 21 bts.mneblos"
+    },
+    {
+      "temp_key": "HAB_091992",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Da Santiago de Caba y escalas varor Ouba, cap. Lsmar-159 sabos café, 4 fardos cueros. 48 oneros; 10 aac0@ cacao, 1 caja sombreros, 1oaja paraguas, 150 garrafones ginebra; losja peleteria. 2 barriles y 1 caja cigarros, I bauly 1 maleta prendoria, 2 los bastidores. 1 oja y 4 barilles paleteria, 86 reses, 1 caballo, 1 caja dulce y 1 cala 1ropa."
+    },
+    {
+      "temp_key": "HAB_091993",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Nuevitas g. Dichosa p. Rivas-85 caballos leña, 225 cuoron, 1 o. trenolllas, 5 idem maohetes, 1 barril algedon, 9 serones, 1 banco, 1 o. efectos cocina, 2 masse yarey y 1 baul ropa de uso."
+    },
+    {
+      "temp_key": "HAB_095173",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Santiago de Cuba y escalas vap Saratoga, cap. Gane, 166 s. cacao, 100 c frutas. 10. jabon, 43 reses. 10 bles, azúcar, 6 buites efecto, 6 a. frijoles, 25 lios palas. 25 chachiae, 4 fardos suela, 2 id. ropa. 3 c. mercancias, 1 0. sombreros, 1 o. sables, 1 c. chocolate, 1 caballo, 2 c. poscado, 1 barril café, 1 c. dulces, 3 s. pimenton, 3 fardos papel. I janla sinsontes."
+    },
+    {
+      "temp_key": "HAB_095174",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Santiago de Cuba y escalas vap. Manuela, cap. ViHamil, 30 blea, aceite de ceco, 1 c. poleteria, 1. dulce."
+    },
+    {
+      "temp_key": "HAB_095175",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sierra Morena g. Nuestra Señora del Carmen, p. Nulos, fons carbon."
+    },
+    {
+      "temp_key": "HAB_095176",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas vap. Comanditatio, cap. Suarez, 1 tercios cueros. 10 lius suela, 4 id. vaquota, 6 estuchos azúcar. 1 c. efectos, 1 c. ropa, 2 bultos sierras."
+    },
+    {
+      "temp_key": "HAB_095177",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Cárdenas g. Aguila de Oro, p. Marin, 63 atados listones cedro, 26 cantos, 35 blea, harina, 2 c. chocolate."
+    },
+    {
+      "temp_key": "HAB_095178",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas g. Villa de Gijon, p. Zaragoza, 1.000. bles. harina, 63 atados llatones de cedin, 1 huacal y 1 c. losa."
+    },
+    {
+      "temp_key": "HAB_095179",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Matanzas g. Dos Hermanas, p. Visquerra, 3.000 arrobas tasajo, 100 c. jabon, 30 lios papel, 18 garrafones almondras, 4 banles, 1 c. quesos, 1 c. azafrań, 1 c. toci urta, 1 barril frijolen."
+    },
+    {
+      "temp_key": "HAB_095180",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De las Tunas Cinco Hermanas, p. Vico, 400 atados yarey. 400 miragoanos, 97 cerdos."
+    },
+    {
+      "temp_key": "HAB_095181",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Mantung. Margarita, p. Torros, 400 lbs. conchas carey. 200 yngos, 200 arrobas laua miraguano, 2008. carbon, 200 caballos loña, 150 camas carreta, 50 arrobas cera 2 c. quincalla."
+    },
+    {
+      "temp_key": "HAB_095182",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Santa Isabel g. Isabelita, n. Ruiz, 600 8. carbon."
+    },
+    {
+      "temp_key": "HAB_095183",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Santa Rosa g. Anita, p. Torres, 260 miraguanos."
+    },
+    {
+      "temp_key": "HAB_095184",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Bajas g. Carmen Nombro do Dies, p. Gallego, coo varas cedro y majagna."
+    },
+    {
+      "temp_key": "HAB_095185",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De la Mulata K. Especulacion, p. Suao, 600 8. carbon."
+    },
+    {
+      "temp_key": "HAB_095186",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Del Mariol g. Jóven Magdalena, p. Anlot, G arrobas picadura."
+    },
+    {
+      "temp_key": "HAB_095187",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Barazoa bal. San José, p. Iglesias, 400 s. cul."
+    },
+    {
+      "temp_key": "HAB_095408",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Samiago de Cuba y escalas vapor Cuba, cap. Bondiguren, 70 cajas frutas, 125 sacos cacao, 505 gatratones vagre, 6 item vino, 51 teries tabaco, o barriles conas, 31 hntes efectos, 11 saccs y 1 barril café, 8 fardes suelo, 10 baralles cerveza, 4 cajai dulce, 3 cuores, 1 caja yuu fardo papel, una caja rom, una idem modias, uua idem chocolate, una idem peleteria."
+    },
+    {
+      "temp_key": "HAB_095409",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Congas gol. Paquoto Victoria, pat. Dans, CCJ sa cos carbon."
+    },
+    {
+      "temp_key": "HAB_095410",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Congas gol. Paquoto Victoria, pat. Dans, CCJ sa cos carbon. De la Tiago Josefa, pat Mas 600 sacoa carbon."
+    },
+    {
+      "temp_key": "HAB_095411",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Cárdenas berg. gol. Amistad, pat. Valent, 21 planolins, 12 sacos mais, 10 boooyes vavios, 3 cojas ofectos, 8ac03 carbon, una caja nzúcar, un saco ropa."
+    },
+    {
+      "temp_key": "HAB_095412",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Jaruco balandro Covadonga, pat. Tasse, 100 fancgaз maiz."
+    },
+    {
+      "temp_key": "HAB_095413",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Afantoa gel. Francisca Gozor, pat. Fobres, 800 &acos cat bon, 7 tercios tabaco."
+    },
+    {
+      "temp_key": "HAB_095930",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Calbarien g. Antonica, p. Daflsco: 255 tercias tabaco, 000 vs. madera, 103 caotos, 33 lios hierro, 6 c. higos 60. conservas, 8o. champaguo, e. cera, 2 s. capenja³, 1 balto efecte."
+    },
+    {
+      "temp_key": "HAB_095931",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Ds San Carotano y escalas vap. B. Honda, cap Casi, 172 tercios tabaco."
+    },
+    {
+      "temp_key": "HAB_095932",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Pto, del Padro g. Tres Hermanae p. Bornaze: GOO caballos leña, CO camiones 12 piczas madoras."
+    },
+    {
+      "temp_key": "HAB_095933",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Nuevitas y. Emilia, p O. Bicaue, 1 baltos equipajo, 33 cueros, 23 bits arbo, 5 carretan, 2 baltos cardy id efootos."
+    },
+    {
+      "temp_key": "HAB_095934",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De id. g. Estrolla p. Tar, eu lastra.."
+    },
+    {
+      "temp_key": "HAB_095935",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Sagus g. Gorin p Ensonat: 300 doc. segas, 40 cajas ostiones, 27 o. corca, 27 pp sevardiente, ruodas 1 c. maquinaria."
+    },
+    {
+      "temp_key": "HAB_095936",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Carahatas g. Terosita p. Sto. Domingo. 252 torcles tabaco 75 a. maíz."
+    },
+    {
+      "temp_key": "HAB_095937",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do S. Merona g. Maria p. Fernandtz: 600 s. carbon."
+    },
+    {
+      "temp_key": "HAB_095938",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do la Tjag. S Francisco p. Marticoz: 600 sacoscor. bon"
+    },
+    {
+      "temp_key": "HAB_095939",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De id. g. Josefa p. pemar, 000 a. carbon."
+    },
+    {
+      "temp_key": "HAB_095940",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cárdenas g. Mercedita, p. Herrera: 300 e. arroz 83 o. azúcar, 21 c. bacalao, 12 pp.aguardiouto, 8 r. malz. G tercios suela, 9 torcics cuiroa, 10 boci, vacios, 3 torcies carnasa, vários muebles."
+    },
+    {
+      "temp_key": "HAB_095941",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Matanzas g: Amalia, p. Perez: 1500 ar. tasejo, 130 c. azúcar, 113 bles. oerveza, dios c. fideos, 2 c. tabaco, 1 caja bacalao I c. efectos."
+    },
+    {
+      "temp_key": "HAB_095942",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Gibara balandro Covadonga p. Tasio: 50 s. matz, 70 ar. frijoles."
+    },
+    {
+      "temp_key": "HAB_095943",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Manzanillog Blanca p. Roca: 259 cueros, 83 pipas pacias, 18 seropes yarey, piezas madera, 42 paquetes so rones, 91 bultos muebles y efectes, & bultos cobro viejo."
+    },
+    {
+      "temp_key": "HAB_095944",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De id. g. Gahel Eona p. Roen: 83 pp vaclas."
+    },
+    {
+      "temp_key": "HAB_095945",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Bajus g. Mabuchita, p. Fuster: 700 va. msdcra, 200 8. carbon."
+    },
+    {
+      "temp_key": "HAB_095946",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Ortigosa balandro San José, pat Porera, en lagtre."
+    },
+    {
+      "temp_key": "HAB_095947",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "Do Baracoa boto Cecilia Mantela, p. Naficz: 600 acos"
+    },
+    {
+      "temp_key": "HAB_109324",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "De Cuba y escalas cap. Bldaguren: 32 19. noolte COOO, 19 BROO onene, 18 onjas sidra y slectos."
+    },
+    {
+      "temp_key": "HAB_123169",
+      "note": "Esta entrada no tiene el parsed text",
+      "parsed_text": "St. Thomas y escalas en 9 dias vap. esp. Ramon de Harora, cap. Videgaren trip 37, tons 64, con ca fa á R. de Herrera-Pasaros 14 de tránsito."
+    },
+    {
+      "temp_key": "HAB_169314",
+      "note": "Esta entrada no tiene el parsed text y se debe actualizar el cargo_list",
+      "parsed_text": "Día 4 De New Castle en 22 días, vapor inglés Mexican Prince, capitán Young, toneladas 3027, en lastre, consignado á Cuban Destilling Co."
+    }
+  ]
+}
