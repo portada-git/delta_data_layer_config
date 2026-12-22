@@ -67,11 +67,22 @@
         "n": 4
       }
     },
+    "token_coverage": {
+      "class": "TokenCoverageAlgorithm",
+      "thresholds": [
+        0.8,
+        0.5
+      ],
+      "params": {
+        "min_token_similarity": 0.8,
+        "stopwords": ["de", "del", "la", "las", "el", "los", "y", "e"]
+      }
+    },
     "phonetic_dm": {
       "class": "PhoneticDmAlgorithm",
       "thresholds": [
         0.9,
-        0.75
+        0.78
       ],
       "params": {}
     },
@@ -139,6 +150,12 @@
       "field_r": "voice",
       "entity_type": "known_entities",
       "type": "voice-citation",
+      "candidate_selection": {
+        "list_type": "incomplete",
+        "threshold": 0.65,
+        "max_tied_candidates": 15,
+        "max_weight_gap": 10
+      },
       "algorithms": [
         "levenshtein",
         "jaro_winkler",
@@ -152,6 +169,12 @@
       "field_r": "voice",
       "entity_type": "known_entities",
       "type": "voice-citation",
+      "candidate_selection": {
+        "list_type": "complete",
+        "threshold": 0.65,
+        "max_tied_candidates": 15,
+        "max_weight_gap": 10
+      },
       "algorithms": [
         "root_levenshtein",
         "phonetic_dm",
@@ -163,9 +186,14 @@
       "field_r": "voice",
       "entity_type": "known_entities",
       "type": "voice-citation",
+      "candidate_selection": {
+        "list_type": "complete",
+        "threshold": 0.65,
+        "max_tied_candidates": 15,
+        "max_weight_gap": 10
+      },
       "algorithms": [
-        "levenshtein",
-        "jaro_winkler",
+        "levenshtein_jaro_winkler",
         "byt5"
       ]
     },
@@ -174,9 +202,15 @@
       "field_r": "voice",
       "entity_type": "known_entities",
       "type": "voice-citation",
+      "candidate_selection": {
+        "list_type": "complete",
+        "threshold": 0.65,
+        "max_tied_candidates": 15,
+        "max_weight_gap": 10
+      },
       "algorithms": [
-        "levenshtein",
-        "jaro_winkler",
+        "levenshtein_jaro_winkler",
+        "ngram_2",
         "byt5"
       ]
     },
@@ -185,21 +219,37 @@
       "field_r": "voice",
       "entity_type": "known_entities",
       "type": "voice-citation",
+      "candidate_selection": {
+        "list_type": "complete",
+        "threshold": 0.65,
+        "max_tied_candidates": 15,
+        "max_weight_gap": 10
+      },
       "algorithms": [
-        "levenshtein",
-        "jaro_winkler",
+        "root_levenshtein",
         "phonetic_dm",
-        "byt5"
-      ]
+        "byt5",
+        "token_coverage"
+      ],
+      "algorithm_overrides": {
+        "phonetic_dm": {"thresholds": [0.95, 0.9]},
+        "token_coverage": {"thresholds": [1.0, 0.8, 0.5]}
+      }
     },
     "master_role": {
       "field_l": "citation",
       "field_r": "voice",
       "entity_type": "known_entities",
       "type": "voice-citation",
+      "candidate_selection": {
+        "list_type": "complete",
+        "threshold": 0.65,
+        "max_tied_candidates": 15,
+        "max_weight_gap": 10
+      },
       "algorithms": [
         "levenshtein",
-        "jaro_winkler",
+        "text2vec",
         "phonetic_dm",
         "byt5"
       ]
@@ -209,13 +259,17 @@
       "field_r": "voice",
       "entity_type": "known_entities",
       "type": "voice-citation",
+      "candidate_selection": {
+        "list_type": "incomplete",
+        "threshold": 0.65,
+        "max_tied_candidates": 15,
+        "max_weight_gap": 10
+      },
       "algorithms": [
         "levenshtein",
-        "jaro_winkler",
         "ngram_3",
         "phonetic_dm",
         "text2vec",
-        "fasttext",
         "byt5"
       ]
     },
@@ -224,9 +278,14 @@
       "field_r": "voice",
       "entity_type": "known_entities",
       "type": "voice-citation",
+      "candidate_selection": {
+        "list_type": "complete",
+        "threshold": 0.65,
+        "max_tied_candidates": 15,
+        "max_weight_gap": 10
+      },
       "algorithms": [
         "levenshtein",
-        "jaro_winkler",
         "byt5"
       ]
     }
